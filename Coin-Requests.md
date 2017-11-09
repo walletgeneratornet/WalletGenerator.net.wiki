@@ -15,3 +15,4 @@ You can request a coin here or vote on existing ones to be implemented.
 * Nem
 * ATL
 * ENJIN
+* Dimecoin
