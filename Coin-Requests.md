@@ -9,3 +9,9 @@ You can request a coin here or vote on existing ones to be implemented.
 * Mastercoin: https://github.com/mastercoin/mastercoin-source
 * Spartaincoin: https://github.com/spartanncoin/spartancoin
 * Demoncoin: https://github.com/osteth/DemonCoin
+* Zcash: https://z.cash/
+* Ethereum
+* Byteball
+* Nem
+* ATL
+* ENJIN
