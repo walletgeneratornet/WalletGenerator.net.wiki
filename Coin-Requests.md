@@ -1,5 +1,6 @@
 You can request a coin here or vote on existing ones to be implemented.
 
+* ColossusCoinXT: https://github.com/ColossusCoinXT/ColossusCoinXT/
 * Offerings to Cthulhu: https://github.com/thegreatoldone/offerings
 * Battlecoin: https://github.com/battlecoin/Battlecoinsource
 * Shirecoin: https://github.com/shirecoin/shirecoin
