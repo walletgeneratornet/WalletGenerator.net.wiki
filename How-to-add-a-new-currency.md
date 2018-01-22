@@ -18,7 +18,8 @@ Each currency use a specific prefix in both public address and WIF private key a
 3. Go to https://walletgenerator.net/ or your local copy and open the development tools (usually F12) and go to the javascript console.
 4. Run the following command with the address you just copied:
 `"0x"+Bitcoin.Address.decodeString('DJYXr7uhXYVNoWnYxtvihJNHvzWXBZfG9G')[0].toString(16)`
-You should get a hexadecimal number like 0x1e. This is the **network version**. If you get an error, there is probably some changes in the address format and we won't be able to support it.
+You should get a hexadecimal number like 0x1e. This is the **network version**.
+> If you get an error, you can try `Bitcoin.Address.decodeString('1Kbhqr4Q1V6FQA7CU5N32x5729JWBdoNjW').slice(0, -20).map(x => "0x"+ x.toString(16))`. Some currencies like ZCash use two number instead of one. In this case you should use both number like this:`[0x1c,0xb8]`. If you still have an error there is probably some changes in the address format and we won't be able to support it.
 5. Now, we will need a private key in Wallet Import Format (WIF). Go to your software wallet and find the console (usually in the Debug window). Now run the following command with your own public address:
 `dumpprivkey DJYXr7uhXYVNoWnYxtvihJNHvzWXBZfG9G`
 This is you private key.
